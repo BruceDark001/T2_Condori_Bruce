@@ -1,0 +1,44 @@
+﻿@model T2_Condori_Bruce.Models.Distribuidor
+@{
+    ViewData["Title"] = "Modificar Distribuidor";
+}
+
+<div class="container mt-4" style="max-width: 600px;">
+    <div class="card shadow">
+        <div class="card-header bg-warning text-dark"><h4 class="mb-0 fw-bold">Actualizar Datos</h4></div>
+        <div class="card-body">
+            <form asp-action="Editar">
+                <input type="hidden" asp-for="Id" />
+                <div class="mb-3">
+                    <label asp-for="NombreDistribuidor" class="form-label fw-bold"></label>
+                    <input asp-for="NombreDistribuidor" class="form-control" />
+                    <span asp-validation-for="NombreDistribuidor" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="RazonSocial" class="form-label fw-bold"></label>
+                    <input asp-for="RazonSocial" class="form-control" />
+                    <span asp-validation-for="RazonSocial" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="Telefono" class="form-label fw-bold"></label>
+                    <input asp-for="Telefono" class="form-control" />
+                    <span asp-validation-for="Telefono" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="AnioInicioOperacion" class="form-label fw-bold"></label>
+                    <input asp-for="AnioInicioOperacion" type="number" class="form-control" />
+                    <span asp-validation-for="AnioInicioOperacion" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="Contacto" class="form-label fw-bold"></label>
+                    <input asp-for="Contacto" class="form-control" />
+                    <span asp-validation-for="Contacto" class="text-danger"></span>
+                </div>
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-warning w-100 fw-bold">Actualizar</button>
+                    <a asp-action="Index" class="btn btn-secondary w-100 fw-bold">Regresar</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
